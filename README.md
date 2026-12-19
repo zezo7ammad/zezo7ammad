@@ -47,7 +47,7 @@ CEHv13, eWPTXv3, and eMAPTv2-certified cybersecurity specialist with dual B.S. d
 ### Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=zezo7amaad&bg_color=00000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=zezo7ammad&bg_color=00000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true" alt="activity graph" />
 </p>
 
 ### Dev Quote
@@ -57,4 +57,4 @@ CEHv13, eWPTXv3, and eMAPTv2-certified cybersecurity specialist with dual B.S. d
 </p>
 
 ---
-<p align="center"><i>From <a href="https://github.com/zezo7amaad">zezo7amaad</a></i></p>
+<p align="center"><i>From <a href="https://github.com/zezo7ammad">zezo7ammad</a></i></p>
