@@ -1,16 +1,16 @@
 <p align="center">
   <a href="https://github.com/zezo7amaad">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2f81f7&fontSize=54&height=90&width=730&text=Hello!%20I'm%20Abdelaziz" alt="Hello! I'm Abdelaziz" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=00FF41&fontSize=54&height=90&width=730&text=Hello!%20I'm%20Abdelaziz" alt="Hello! I'm Abdelaziz" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=e3b341&center=true&vCenter=true&width=900&height=44&lines=Penetration+Tester+%7C+Ethical+Hacker+%7C+Security+Researcher+%7C+CEHv13;CEHv13%2C+eWPTX+%26+eMAPT+Certified+%7C+Dual+B.S.+in+Cybersecurity;Web%2C+API%2C+Mobile+%26+Network+Offensive+Security" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=950&height=44&lines=Penetration+Tester+%7C+Ethical+Hacker+%7C+Security+Researcher+%7C+CEHv13+%7C+eWPTX+%7C+eMAPT;Dual+B.S.+in+Cybersecurity+%7C+Web%2C+API%2C+Mobile+%26+Network+Offensive+Security" alt="Typing headlines" />
 </p>
 
-### About Me
+### `[01]` About Me
 
-**Penetration Tester | Ethical Hacker | Security Researcher | CEHv13**
+**Penetration Tester | Ethical Hacker | Security Researcher | CEHv13 | eWPTX | eMAPT**
 
 CEHv13, eWPTX, and eMAPT-certified cybersecurity specialist with dual B.S. degrees in Cybersecurity. Focused on web application, API, mobile, and network penetration testing—combining hands-on vulnerability research, exploit validation, and custom offensive security tooling to uncover and eliminate real-world attack vectors.
 
@@ -18,63 +18,62 @@ CEHv13, eWPTX, and eMAPT-certified cybersecurity specialist with dual B.S. degre
 - **Certifications:** `CEHv13` · `eWPTX` · `eMAPT`
 - **Building:** Open-source security scanners, recon automation workflows, and offensive security utilities
 
-### Security Arsenal
+### `[02]` Security Arsenal
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Nmap-1B1F23?style=for-the-badge" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Nuclei-1B1F23?style=for-the-badge" alt="Nuclei" />
-  <img src="https://img.shields.io/badge/FFUF-1B1F23?style=for-the-badge" alt="FFUF" />
-  <img src="https://img.shields.io/badge/Subfinder-1B1F23?style=for-the-badge" alt="Subfinder" />
-  <img src="https://img.shields.io/badge/HTTPX-1B1F23?style=for-the-badge" alt="HTTPX" />
-  <img src="https://img.shields.io/badge/Hashcat-1B1F23?style=for-the-badge" alt="Hashcat" />
+  <img src="https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00FF41" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=FF003C" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/OWASP-0D1117?style=for-the-badge&logo=owasp&logoColor=00FF41" alt="OWASP" />
+  <img src="https://img.shields.io/badge/Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=FF003C" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=00FF41" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&labelColor=00FF41" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Nuclei-0D1117?style=for-the-badge&labelColor=FF003C" alt="Nuclei" />
+  <img src="https://img.shields.io/badge/FFUF-0D1117?style=for-the-badge&labelColor=00FF41" alt="FFUF" />
+  <img src="https://img.shields.io/badge/Subfinder-0D1117?style=for-the-badge&labelColor=00FF41" alt="Subfinder" />
+  <img src="https://img.shields.io/badge/HTTPX-0D1117?style=for-the-badge&labelColor=00FF41" alt="HTTPX" />
+  <img src="https://img.shields.io/badge/Hashcat-0D1117?style=for-the-badge&labelColor=FF003C" alt="Hashcat" />
 </p>
 
-### Security Domains
+### `[03]` Security Domains
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Web_Application_Pentesting-2f81f7?style=for-the-badge" alt="Web Application Pentesting" />
-  <img src="https://img.shields.io/badge/API_Security-1f6feb?style=for-the-badge" alt="API Security" />
-  <img src="https://img.shields.io/badge/Mobile_Pentesting-388bfd?style=for-the-badge" alt="Mobile Pentesting" />
-  <img src="https://img.shields.io/badge/Network_Pentesting-1B1F23?style=for-the-badge" alt="Network Pentesting" />
-  <img src="https://img.shields.io/badge/Vulnerability_Research-da3633?style=for-the-badge" alt="Vulnerability Research" />
-  <img src="https://img.shields.io/badge/Bug_Bounty_Hunting-e3b341?style=for-the-badge" alt="Bug Bounty Hunting" />
-  <img src="https://img.shields.io/badge/Recon_%26_Automation-238636?style=for-the-badge" alt="Recon & Automation" />
-  <img src="https://img.shields.io/badge/Exploit_Validation-8957e5?style=for-the-badge" alt="Exploit Validation" />
-  <img src="https://img.shields.io/badge/OWASP_Top_10-1B1F23?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP Top 10" />
-  <img src="https://img.shields.io/badge/Auth_%26_Session_Security-1B1F23?style=for-the-badge" alt="Auth & Session Security" />
+  <img src="https://img.shields.io/badge/Web_Application_Pentesting-0D1117?style=for-the-badge&logo=owasp&logoColor=00FF41" alt="Web Application Pentesting" />
+  <img src="https://img.shields.io/badge/API_Security-0D1117?style=for-the-badge&logo=postman&logoColor=00FF41" alt="API Security" />
+  <img src="https://img.shields.io/badge/Mobile_Pentesting-0D1117?style=for-the-badge&logo=android&logoColor=00FF41" alt="Mobile Pentesting" />
+  <img src="https://img.shields.io/badge/Network_Pentesting-0D1117?style=for-the-badge&logo=cisco&logoColor=00FF41" alt="Network Pentesting" />
+  <img src="https://img.shields.io/badge/Vulnerability_Research-0D1117?style=for-the-badge&logo=hackthebox&logoColor=FF003C" alt="Vulnerability Research" />
+  <img src="https://img.shields.io/badge/Bug_Bounty_Hunting-0D1117?style=for-the-badge&logo=hackerone&logoColor=FF003C" alt="Bug Bounty Hunting" />
+  <img src="https://img.shields.io/badge/Recon_%26_Automation-0D1117?style=for-the-badge&logo=gnubash&logoColor=00FF41" alt="Recon & Automation" />
+  <img src="https://img.shields.io/badge/Exploit_Validation-0D1117?style=for-the-badge&logo=kalilinux&logoColor=FF003C" alt="Exploit Validation" />
+  <img src="https://img.shields.io/badge/Auth_%26_Session_Security-0D1117?style=for-the-badge&logo=jsonwebtokens&logoColor=00FF41" alt="Auth & Session Security" />
 </p>
 
-### Connect With Me
+### `[04]` Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/abdelaziz-mohamed5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/zezo7ammad"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://instagram.com/zezo7ammad"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://tiktok.com/@zezo7ammad"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.linkedin.com/in/abdelaziz-mohamed5"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF41" alt="LinkedIn" /></a>
+  <a href="https://x.com/zezo7ammad"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=00FF41" alt="X" /></a>
+  <a href="https://instagram.com/zezo7ammad"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=00FF41" alt="Instagram" /></a>
+  <a href="https://tiktok.com/@zezo7ammad"><img src="https://img.shields.io/badge/TikTok-0D1117?style=for-the-badge&logo=tiktok&logoColor=00FF41" alt="TikTok" /></a>
 </p>
 
-### GitHub Stats
+### `[05]` GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=zezo7amaad&show_icons=true&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=zezo7amaad&layout=compact&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=zezo7amaad&show_icons=true&theme=tokyonight&title_color=00FF41&icon_color=00FF41&text_color=c9d1d9&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=zezo7amaad&layout=compact&theme=tokyonight&title_color=00FF41&icon_color=00FF41&text_color=c9d1d9&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
-### Contribution Graph
+### `[06]` Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=zezo7amaad&bg_color=00000000&color=2f81f7&line=2f81f7&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=zezo7amaad&bg_color=00000000&color=00FF41&line=00FF41&point=FF003C&area=true&hide_border=true" alt="activity graph" />
 </p>
 
-### Dev Quote
+### `[07]` Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev quote" />
 </p>
 
 ---
