@@ -1,49 +1,58 @@
 <p align="center">
   <a href="https://github.com/zezo7amaad">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2f81f7&fontSize=54&height=90&width=730&text=Hello!%20I'm%20Abdelaziz" alt="Hello! I&#39;m Abdelaziz" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2f81f7&fontSize=54&height=90&width=730&text=Hello!%20I'm%20Abdelaziz" alt="Hello! I'm Abdelaziz" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=e3b341&center=true&vCenter=true&width=900&height=44&lines=CEH%2C%20eWPTX%2C%20and%20eMAPT%20certified%2C%20with%20dual%20B.S.%20degrees%20in%20Cybersecurity." alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=e3b341&center=true&vCenter=true&width=900&height=44&lines=Penetration+Tester+%7C+Ethical+Hacker+%7C+Security+Researcher+%7C+CEHv13;CEHv13%2C+eWPTX+%26+eMAPT+Certified+%7C+Dual+B.S.+in+Cybersecurity;Web%2C+API%2C+Mobile+%26+Network+Offensive+Security" alt="Typing headlines" />
 </p>
 
 ### About Me
 
-CEH, eWPTX, and eMAPT-certified Junior Penetration Tester with dual B.S. degrees in cybersecurity. Positioned as a dedicated offensive security specialist focused on web, mobile, and network penetration testing, combining rigorous exploit validation with custom tool development to eliminate enterprise attack vectors.
+**Penetration Tester | Ethical Hacker | Security Researcher | CEHv13**
 
-### Tech Stack
+CEHv13, eWPTX, and eMAPT-certified cybersecurity specialist with dual B.S. degrees in Cybersecurity. Focused on web application, API, mobile, and network penetration testing—combining hands-on vulnerability research, exploit validation, and custom offensive security tooling to uncover and eliminate real-world attack vectors.
+
+- **Focus Areas:** Web & API Security (OWASP Top 10, IDOR/BOLA, Auth/Session Flaws, Injection), Mobile & Network Pentesting, Vulnerability Research
+- **Certifications:** `CEHv13` · `eWPTX` · `eMAPT`
+- **Building:** Open-source security scanners, recon automation workflows, and offensive security utilities
+
+### Security Arsenal
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-1B1F23?style=for-the-badge" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Nuclei-1B1F23?style=for-the-badge" alt="Nuclei" />
+  <img src="https://img.shields.io/badge/FFUF-1B1F23?style=for-the-badge" alt="FFUF" />
+  <img src="https://img.shields.io/badge/Subfinder-1B1F23?style=for-the-badge" alt="Subfinder" />
+  <img src="https://img.shields.io/badge/HTTPX-1B1F23?style=for-the-badge" alt="HTTPX" />
+  <img src="https://img.shields.io/badge/Hashcat-1B1F23?style=for-the-badge" alt="Hashcat" />
+</p>
+
+### Security Domains
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Web_Application_Pentesting-2f81f7?style=for-the-badge" alt="Web Application Pentesting" />
+  <img src="https://img.shields.io/badge/API_Security-1f6feb?style=for-the-badge" alt="API Security" />
+  <img src="https://img.shields.io/badge/Mobile_Pentesting-388bfd?style=for-the-badge" alt="Mobile Pentesting" />
+  <img src="https://img.shields.io/badge/Network_Pentesting-1B1F23?style=for-the-badge" alt="Network Pentesting" />
+  <img src="https://img.shields.io/badge/Vulnerability_Research-da3633?style=for-the-badge" alt="Vulnerability Research" />
+  <img src="https://img.shields.io/badge/Bug_Bounty_Hunting-e3b341?style=for-the-badge" alt="Bug Bounty Hunting" />
+  <img src="https://img.shields.io/badge/Recon_%26_Automation-238636?style=for-the-badge" alt="Recon & Automation" />
+  <img src="https://img.shields.io/badge/Exploit_Validation-8957e5?style=for-the-badge" alt="Exploit Validation" />
+  <img src="https://img.shields.io/badge/OWASP_Top_10-1B1F23?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP Top 10" />
+  <img src="https://img.shields.io/badge/Auth_%26_Session_Security-1B1F23?style=for-the-badge" alt="Auth & Session Security" />
 </p>
 
 ### Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/www.linkedin.com/in/ abdelaziz-mohamed5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/abdelaziz-mohamed5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/zezo7ammad"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://instagram.com/zezo7ammad"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://tiktok.com/@zezo7ammad"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
@@ -69,4 +78,4 @@ CEH, eWPTX, and eMAPT-certified Junior Penetration Tester with dual B.S. degrees
 </p>
 
 ---
-<p align="center"><i> From <a href="https://github.com/zezo7amaad">zezo7amaad</a></i></p>
+<p align="center"><i>From <a href="https://github.com/zezo7amaad">zezo7amaad</a></i></p>
