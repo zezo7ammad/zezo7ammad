@@ -18,22 +18,6 @@ CEHv13, eWPTX, and eMAPT-certified cybersecurity specialist with dual B.S. degre
 - **Certifications:** `CEHv13` · `eWPTX` · `eMAPT`
 - **Building:** Open-source security scanners, recon automation workflows, and offensive security utilities
 
-### Security Arsenal
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Kali_Linux-FFFFFF?style=for-the-badge&logo=kalilinux&logoColor=000000" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FFFFFF?style=for-the-badge&logo=burpsuite&logoColor=000000" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/OWASP-FFFFFF?style=for-the-badge&logo=owasp&logoColor=000000" alt="OWASP" />
-  <img src="https://img.shields.io/badge/Metasploit-FFFFFF?style=for-the-badge&logo=metasploit&logoColor=000000" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/Wireshark-FFFFFF?style=for-the-badge&logo=wireshark&logoColor=000000" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Nmap-FFFFFF?style=for-the-badge&logo=gnubash&logoColor=000000" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Nuclei-FFFFFF?style=for-the-badge&logo=gnubash&logoColor=000000" alt="Nuclei" />
-  <img src="https://img.shields.io/badge/FFUF-FFFFFF?style=for-the-badge&logo=gnubash&logoColor=000000" alt="FFUF" />
-  <img src="https://img.shields.io/badge/Subfinder-FFFFFF?style=for-the-badge&logo=gnubash&logoColor=000000" alt="Subfinder" />
-  <img src="https://img.shields.io/badge/HTTPX-FFFFFF?style=for-the-badge&logo=gnubash&logoColor=000000" alt="HTTPX" />
-  <img src="https://img.shields.io/badge/Hashcat-FFFFFF?style=for-the-badge&logo=gnubash&logoColor=000000" alt="Hashcat" />
-</p>
-
 ### Security Domains
 
 <p align="left">
@@ -52,11 +36,11 @@ CEHv13, eWPTX, and eMAPT-certified cybersecurity specialist with dual B.S. degre
 ### Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/abdelaziz-mohamed5"><img src="https://img.shields.io/badge/LinkedIn-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@kerotato2008"><img src="https://img.shields.io/badge/Medium-FFFFFF?style=for-the-badge&logo=medium&logoColor=000000" alt="Medium" /></a>
-  <a href="https://x.com/zezo7ammad"><img src="https://img.shields.io/badge/X-FFFFFF?style=for-the-badge&logo=x&logoColor=000000" alt="X" /></a>
-  <a href="https://instagram.com/zezo7ammad"><img src="https://img.shields.io/badge/Instagram-FFFFFF?style=for-the-badge&logo=instagram&logoColor=000000" alt="Instagram" /></a>
-  <a href="https://tiktok.com/@zezo7ammad"><img src="https://img.shields.io/badge/TikTok-FFFFFF?style=for-the-badge&logo=tiktok&logoColor=000000" alt="TikTok" /></a>
+  <a href="https://www.linkedin.com/in/abdelaziz-mohamed5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@kerotato2008"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://x.com/zezo7ammad"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/zezo7ammad"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://tiktok.com/@zezo7ammad"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 </p>
 
 ### GitHub Stats
