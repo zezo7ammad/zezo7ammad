@@ -5,17 +5,17 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=44&lines=Penetration+Tester+%7C+Ethical+Hacker+%7C+Security+Researcher;CEHv13+%7C+eWPTX+%7C+eMAPT+%7C+Dual+B.S.+in+Cybersecurity;Web%2C+API%2C+Mobile+%26+Network+Offensive+Security" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=44&lines=Penetration+Tester+%7C+Ethical+Hacker+%7C+Security+Researcher;CEHv13+%7C+eWPTXv3+%7C+eMAPTv2+%7C+Dual+B.S.+in+Cybersecurity;Web%2C+API%2C+Mobile+%26+Network+Offensive+Security" alt="Typing headlines" />
 </p>
 
 ### About Me
 
-**Penetration Tester | Ethical Hacker | Security Researcher | CEHv13 | eWPTX | eMAPT**
+**Penetration Tester | Ethical Hacker | Security Researcher | CEHv13 | eWPTXv3 | eMAPTv2**
 
-CEHv13, eWPTX, and eMAPT-certified cybersecurity specialist with dual B.S. degrees in Cybersecurity. Focused on web application, API, mobile, and network penetration testing—combining hands-on vulnerability research, exploit validation, and custom offensive security tooling to uncover and eliminate real-world attack vectors.
+CEHv13, eWPTXv3, and eMAPTv2-certified cybersecurity specialist with dual B.S. degrees in Cybersecurity. Focused on web application, API, mobile, and network penetration testing—combining hands-on vulnerability research, exploit validation, and custom offensive security tooling to uncover and eliminate real-world attack vectors.
 
 - **Focus Areas:** Web & API Security (OWASP Top 10, IDOR/BOLA, Auth/Session Flaws, Injection), Mobile & Network Pentesting, Vulnerability Research
-- **Certifications:** `CEHv13` · `eWPTX` · `eMAPT`
+- **Certifications:** `CEHv13` · `eWPTXv3` · `eMAPTv2`
 - **Building:** Open-source security scanners, recon automation workflows, and offensive security utilities
 
 ### Security Domains
@@ -27,7 +27,7 @@ CEHv13, eWPTX, and eMAPT-certified cybersecurity specialist with dual B.S. degre
   <img src="https://img.shields.io/badge/Network-Pentesting-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Network Pentesting" />
   <img src="https://img.shields.io/badge/Vulnerability-Research-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Vulnerability Research" />
   <img src="https://img.shields.io/badge/Bug_Bounty-Hunting-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Bug Bounty Hunting" />
-  </p>
+</p>
 
 ### Connect With Me
 
