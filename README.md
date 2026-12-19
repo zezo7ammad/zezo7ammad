@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=FFFFFF&center=true&vCenter=true&width=880&height=44&lines=Penetration+Tester+%7C+Ethical+Hacker+%7C+Security+Researcher+%7C+CEHv13+%7C+eWPTX+%7C+eMAPT;Dual+B.S.+in+Cybersecurity+%7C+Web%2C+API%2C+Mobile+%26+Network+Offensive+Security" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=44&lines=Penetration+Tester+%7C+Ethical+Hacker+%7C+Security+Researcher;CEHv13+%7C+eWPTX+%7C+eMAPT+%7C+Dual+B.S.+in+Cybersecurity;Web%2C+API%2C+Mobile+%26+Network+Offensive+Security" alt="Typing headlines" />
 </p>
 
 ### About Me
