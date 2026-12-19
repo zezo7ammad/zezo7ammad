@@ -27,20 +27,14 @@ CEHv13, eWPTX, and eMAPT-certified cybersecurity specialist with dual B.S. degre
   <img src="https://img.shields.io/badge/Network-Pentesting-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Network Pentesting" />
   <img src="https://img.shields.io/badge/Vulnerability-Research-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Vulnerability Research" />
   <img src="https://img.shields.io/badge/Bug_Bounty-Hunting-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Bug Bounty Hunting" />
-  <img src="https://img.shields.io/badge/Recon_%26-Automation-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Recon & Automation" />
-  <img src="https://img.shields.io/badge/Exploit-Validation-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Exploit Validation" />
-  <img src="https://img.shields.io/badge/OWASP-Top_10-FFFFFF?style=for-the-badge&labelColor=E6EDF3&logo=owasp&logoColor=000000" alt="OWASP Top 10" />
-  <img src="https://img.shields.io/badge/Auth_%26_Session-Security-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Auth & Session Security" />
-</p>
+  </p>
 
 ### Connect With Me
 
 <p align="left">
   <a href="https://www.linkedin.com/in/abdelaziz-mohamed5"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@kerotato2008"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://medium.com/@z7o"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="https://x.com/zezo7ammad"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://instagram.com/zezo7ammad"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://tiktok.com/@zezo7ammad"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 </p>
 
 ### GitHub Stats
