@@ -40,8 +40,8 @@ CEHv13, eWPTXv3, and eMAPTv2-certified cybersecurity specialist with dual B.S. d
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=zezo7amaad&show_icons=true&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=zezo7amaad&layout=compact&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=zezo7ammad&show_icons=true&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=zezo7ammad&layout=compact&title_color=FFFFFF&icon_color=FFFFFF&text_color=FFFFFF&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
 
 ### Contribution Graph
