@@ -18,16 +18,6 @@ CEHv13, eWPTXv3, and eMAPTv2-certified cybersecurity specialist with dual B.S. d
 - **Certifications:** `CEHv13` · `eWPTXv3` · `eMAPTv2`
 - **Building:** Open-source security scanners, recon automation workflows, and offensive security utilities
 
-### Security Domains
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Web_App-Pentesting-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Web App Pentesting" />
-  <img src="https://img.shields.io/badge/API-Security-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="API Security" />
-  <img src="https://img.shields.io/badge/Mobile-Pentesting-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Mobile Pentesting" />
-  <img src="https://img.shields.io/badge/Network-Pentesting-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Network Pentesting" />
-  <img src="https://img.shields.io/badge/Vulnerability-Research-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Vulnerability Research" />
-  <img src="https://img.shields.io/badge/Bug_Bounty-Hunting-FFFFFF?style=for-the-badge&labelColor=E6EDF3" alt="Bug Bounty Hunting" />
-</p>
 
 ### Connect With Me
 
