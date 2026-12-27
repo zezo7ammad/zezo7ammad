@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/zezo7amaad">
+  <a href="https://github.com/zezo7ammad">
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=FFFFFF&fontSize=54&height=90&width=730&text=Hello!%20I'm%20Abdelaziz" alt="Hello! I'm Abdelaziz" />
   </a>
 </p>
@@ -15,7 +15,7 @@
 CEHv13, eWPTXv3, and eMAPTv2-certified cybersecurity specialist with dual B.S. degrees in Cybersecurity. Focused on web application, API, mobile, and network penetration testing—combining hands-on vulnerability research, exploit validation, and custom offensive security tooling to uncover and eliminate real-world attack vectors.
 
 - **Focus Areas:** Web & API Security (OWASP Top 10, IDOR/BOLA, Auth/Session Flaws, Injection), Mobile & Network Pentesting, Vulnerability Research
-- **Certifications:** `CEHv13` · `eWPTXv3` · `eMAPTv2`
+- **Certifications:** `CEHv13` · [`eWPTXv3`](https://certs.ine.com/693ab16b-621d-401e-b22e-c94651ce7986) · `eMAPTv2`
 - **Building:** Open-source security scanners, recon automation workflows, and offensive security utilities
 
 
